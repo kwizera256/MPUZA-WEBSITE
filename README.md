@@ -67,7 +67,7 @@ project-folder/
 
 1. Download or clone the repository:
    ```bash
-   git clone https://github.com/niyobernard57/MPUZA-WEBSITE.git
+   git clone https://github.com/kwizera256/MPUZA-WEBSITE.git
 Open the project folder.
 
 Double-click index.html
